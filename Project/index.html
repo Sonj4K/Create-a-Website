@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>LÄHILUONTORETKEILY</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <!-- Linkataan ulkoiseen CSS-tiedostoon -->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Responsiivisuus -->
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+            <div class="container">
+                <a class="navbar-brand" href="#">LÄHILUONTORETKEILY</a>
+
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Etusivu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="miksi.html">Miksi lähiluontoretkeily?</a></li>
+                        <li class="nav-item"><a class="nav-link" href="kohteet.html">Kohteet</a></li>
+                        <li class="nav-item"><a class="nav-link" href="varusteet.html">Varusteet</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container py-4"><!-- Pääsisältö -->
+    <div class="container py-4"> <!-- Bootstrapin container-luokka, joka keskittää sisällön ja lisää paddingia -->
+        <div class="row g-3">
+            <div class="col-md-4">
+                <img src="images/järvi.jpeg" class="img-fluid rounded shadow img-crop" alt="">
+            </div>
+            <div class="col-md-4">
+                <img src="images/pitkospuut.jpeg" class="img-fluid rounded shadow img-crop" alt="">
+            </div>
+            <div class="col-md-4">
+                <img src="images/puut.jpeg" class="img-fluid rounded shadow img-crop" alt="">
+            </div>
+        </div>
+    </div>
+    <div>
+        <p>Pieni retki, suuri vaikutus</p>
+    </div>
+    <p>
+        Lähiluontoretket ovat helppo ja saavutettava tapa lisätä hyvinvointia arkeen. Kun metsään, rannalle tai
+        puistoon
+        voi lähteä suoraan kotiovelta ilman pitkää matkustamista, kynnys ulkoiluun madaltuu merkittävästi. Jo
+        lyhytkin
+        hetki luonnossa rauhoittaa mieltä, laskee stressitasoja ja auttaa palautumaan kiireisestä päivästä.
+    </p>
+
+    <p>
+        Luonnossa liikkuminen parantaa fyysistä kuntoa lempeästi. Epätasainen maasto kehittää tasapainoa ja
+        lihaskuntoa,
+        raikas ilma virkistää, ja kävely tai patikointi tukee sydän- ja verenkiertoelimistön terveyttä. Samalla
+        tulee
+        huomaamatta liikuttua enemmän kuin sisätiloissa.
+    </p>
+
+    <p>
+        Lähiluonto tarjoaa myös mahdollisuuden irrottautua ruuduista ja digitaalisesta kuormituksesta. Luonnon
+        äänet,
+        tuoksut ja maisemat aktivoivat aisteja eri tavalla kuin rakennettu ympäristö. Tämä lisää keskittymiskykyä,
+        luovuutta ja mielen selkeyttä.
+    </p>
+    <h2>Kolme käymisen arvoista kohdetta Tampereella</h2>
+    <ol>
+        <li>Birgitan polku / Kirskaanniemi</li>
+        <li>Halimasjärvi</li>
+        <li>Koukkujärvi</li>
+    </ol>
+    <h3>Haluatko lisää tietoa?</h3>
+    <p>Laita nimesi ja sähköpostiosoitteesi tähän alle, niin saat lisää tietoa ja inspiroivia vinkkejä
+        lähiluontoretkeilyyn.</p>
+         <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    </main>
+   
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="container py-5"> <!-- Bootstrapin container-luokka, joka keskittää sisällön ja lisää paddingia -->
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h4 class="card-title">Halimasjärvi</h4>
+                        <p class="card-text">Upea lähiluontokohde retkeilyyn.</p> <!-- Teksti Halimasjärvestä -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4"> <!-- Uusi kortti Koukkujärvestä -->
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h4 class="card-title">Koukkujärvi</h4>
+                        <p class="card-text">Rauhallinen metsäpolku ja nuotiopaikka.</p>
+                        <!-- Teksti Koukkujärvestä -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4"> <!-- Uusi kortti varusteista -->
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h4 class="card-title">Varusteet</h4>
+                        <p class="card-text">Mitä mukaan lähiluontoretkelle?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light text-white text-center py-2 mt-5 small">
+        <p class="m-0">Copyright 2026 Sonj4K</p>
+    </footer>
+</body>
+
+</html>
